@@ -1,35 +1,34 @@
 ## Joshua Ejiobih
 
-Software Engineer based in Lagos, Nigeria.
+Software engineer in Lagos, Nigeria. Frontend by trade, increasingly interested in what happens behind it.
 
-I build web applications across healthcare, compliance, and community platforms —
-working across frontend architecture, AI integrations, authentication systems,
-and the operational tooling that keeps production software reliable.
-
-Currently deepening my understanding of backend engineering,
-distributed systems, and software architecture.
+I spent the last year and a half building client software across healthcare, UK immigration compliance and community platforms - frontend architecture, AI integration, authentication and access control, and the logging that makes production behaviour visible when something breaks.
 
 ---
 
-**Recent work**
+**Work I'd point at**
 
-- **FoodRisk AI** — AI-powered food safety platform. Built with React, TypeScript, Supabase, and Gemini. Designed an API key rotation system for production AI reliability.
-- **Sponsor Compliance System** — UK Home Office compliance platform. Contributed to RBAC, centralized logging, and a custom production data migration under significant platform constraints.
-- **Spirit Connect** — Progressive web application for guided prayer and journaling. Built automated prayer sessions with synchronized audio across browsers and devices.
+**Sponsor Compliance System** - a compliance platform for UK Home Office Licensed Sponsors. It had been prototyped on a managed platform that offered no database access and no export path, and the data in it was real. I designed a server-side extraction endpoint restricted to Super Administrators, moved the data across in foreign key dependency order, and imported it into an environment the client owns. The platform runs on that data today.
+
+**FoodRisk AI** - an allergen and ingredient analysis tool. Built the frontend from scratch. Replaced OCR with AI-assisted image understanding once it was clear the accuracy wasn't there, and built a key rotation system that fails over between Gemini keys on quota exhaustion so the AI features stay up.
+
+**Spirit Connect** - a guided prayer and journaling platform, built from scratch. The hard problem wasn't the backend; it was getting an automated audio session to behave identically on an iPhone and a desktop browser.
 
 ---
 
-**Stack I work with**
+**Stack**
 
-JavaScript · TypeScript · React · Supabase · Tailwind CSS · Cloudflare · Gemini API · Git
+TypeScript, JavaScript, React, Supabase, Edge Functions, Tailwind, Gemini API, Cloudflare, Vercel, Flutter, Git
 
 ---
 
 **Elsewhere**
 
-Portfolio → [my-portfoio.vercel.app](https://my-portfoio.vercel.app)  
-LinkedIn → [linkedin.com/in/joshua-ejiobih](https://linkedin.com/in/joshua-ejiobih-3993a26a)  
-Email → joshuaejiobih@gmail.com
+Portfolio: [joshua-ejiobih-portfolio.vercel.app](https://joshua-ejiobih-portfolio.vercel.app)
+
+LinkedIn: [linkedin.com/in/joshua-ejiobih](https://www.linkedin.com/in/joshua-ejiobih/)
+
+Email: joshuaejiobih@gmail.com
 
 ---
 
